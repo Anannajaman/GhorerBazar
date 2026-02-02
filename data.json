@@ -1,0 +1,39 @@
+{
+  "topbar": {
+    "text": "আমাদের যে কোন পণ্য অর্ডার করতে কল বা WhatsApp করুন",
+    "whatsapp": "+8801321208940",
+    "hotline": "09642-922922"
+  },
+
+  "icons": {
+    "search": "assets/banner/images.png",
+    "account": "assets/icons/user.svg",
+    "cart": "assets/icons/cart.svg"
+  },
+
+  "logo": "assets/logo.png",
+
+  "menu": [
+    "OFFER ZONE",
+    "Best Seller",
+    "Oil",
+    "Ghee (ঘি)",
+    "Dates (খেজুর)",
+    "খেজুর গুড়",
+    "Honey",
+    "Masala",
+    "Nuts & Seeds",
+    "Tea/Coffee",
+    "Honeycomb",
+    "Organic Zone",
+    "Pickle"
+  ],
+
+  "banner": {
+    "title": "শুরু হোক আপনার হেলদি জার্নি",
+    "subtitle": "সাথে আছে ক্রিস্টাল হানি",
+    "image": "assets/banner/honey.png",
+    "orderText": "অর্ডার করতে যোগাযোগ করুন",
+    "phone": "09642922922"
+  }
+}

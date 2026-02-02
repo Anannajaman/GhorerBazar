@@ -1,0 +1,47 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* TOP BAR */
+.topbar {
+  background: #ff8c2b;
+  color: #fff;
+  text-align: center;
+  font-size: 14px;
+  padding: 6px 10px;
+}
+
+/* HEADER */
+.header-main {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: #ffffff;
+}
+
+.logo {
+  height: 48px;
+}
+
+/* ICONS */
+.header-left img,
+.header-right img {
+  width: 22px;
+  cursor: pointer;
+}
+
+.header-right {
+  display: flex;
+  gap: 20px;
+}
+
+/* MENU */
+.main-menu ul {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+  padding: 10px 40px;
+  margin: 0;
+}
